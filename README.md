@@ -1,19 +1,11 @@
-# 👋 Hey, I'm Aaqib Khan
+# 👋 Hi, I'm Aaqib Khan
 
 ### 🚀 Full-Stack Developer | MERN Stack | React.js | Next.js
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=4%2B+Years+of+Development+Experience;Building+Scalable+Web+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=0EA5E9\&center=true\&vCenter=true\&width=750\&lines=4%2B+Years+of+Development+Experience;Building+Scalable+Web+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Products)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=0EA5E9&width=750&lines=4%2B+Years+of+Development+Experience;Building+Scalable+Web+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Products)
 
-\<p align="center">
-&#x20; \<a href="[https://aaqibkhan-portfolio.vercel.app/](https://aaqibkhan-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit_My_Website-0EA5E9?style=for-the-badge)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Aaqibkhan02](https://github.com/Aaqibkhan02)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Aaqibkhan02-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aaqibkhan02-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://aaqibkhan-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Aaqibkhan02-181717?style=for-the-badge&logo=github)](https://github.com/Aaqibkhan02)
 
 ---
 
@@ -37,46 +29,53 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 
 ---
 
-## 🧰 Technical Skills & Technologies
+## 🧰 Tech Stack & Tools
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-### Database & API Development
+### 🗄️ Database & API
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postman](https://skillicons.dev/icons?i=mongodb,postman)" />
-\</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Tools & Development Environment
+### 🛠️ Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm,vercel](https://skillicons.dev/icons?i=git,github,vscode,npm,vercel)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
 ## 💡 Core Technical Expertise
 
-| Area              | Expertise                                      |
-| ----------------- | ---------------------------------------------- |
-| Frontend          | React.js, Next.js, JavaScript ES6+, TypeScript |
-| UI Development    | HTML5, CSS3, Bootstrap, Tailwind CSS           |
-| Backend           | Node.js, Express.js                            |
-| Database          | MongoDB, MongoDB Atlas                         |
-| API Development   | REST APIs, CRUD Operations                     |
-| Authentication    | JWT, Authentication & Authorization            |
-| Development Tools | Git, GitHub, Postman, VS Code                  |
-| Deployment        | Vercel                                         |
+| Area | Expertise |
+|---|---|
+| Frontend | React.js, Next.js, JavaScript ES6+, TypeScript |
+| UI Development | HTML5, CSS3, Bootstrap, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, MongoDB Atlas |
+| API Development | REST APIs, CRUD Operations |
+| Authentication | JWT, Authentication & Authorization |
+| Development Tools | Git, GitHub, Postman, VS Code |
+| Deployment | Vercel |
 
 ---
 
@@ -110,22 +109,11 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Aaqibkhan02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aaqibkhan02\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aaqibkhan02&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Aaqibkhan02\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aaqibkhan02&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Aaqibkhan02&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Aaqibkhan02\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aaqibkhan02&layout=compact&theme=tokyonight&hide_border=true)
 
----
-
-## 🐍 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Aaqibkhan02/Aaqibkhan02/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Aaqibkhan02/Aaqibkhan02/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=Aaqibkhan02&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -142,12 +130,11 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://aaqibkhan-portfolio.vercel.app/](https://aaqibkhan-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Aaqibkhan02](https://github.com/Aaqibkhan02)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://aaqibkhan-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/Aaqibkhan02)
 
-\<p align="center">   💬 Open to professional opportunities, collaboration, and exciting development projects. \</p>
+💬 Open to professional opportunities, collaboration, and exciting development projects.
 
-\<p align="center">   \*\*Thanks for visiting my profile! ⭐\*\* \</p>
+**⭐ Thanks for visiting my profile!**
 
-\<p align="center">
-&#x20; \*Building today. Innovating tomorrow. 🚀\*
-\</p>
+*Building today. Innovating tomorrow. 🚀*
